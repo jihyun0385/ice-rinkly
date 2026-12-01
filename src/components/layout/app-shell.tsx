@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import React, { useEffect } from "react";
+import React, { useEffect, useRef } from "react";
 import { useHockey } from "@/components/providers/hockey-store";
 import { useTheme } from "@/components/providers/theme-provider";
 import {
@@ -65,16 +65,19 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       ? "/images/logo-dark-animated.gif"
       : "/images/logo-light-animated.gif";
 
+  const isLoggingOutRef = useRef(false);
+
   useEffect(() => {
-    if (isHydrated && !isAuthenticated) {
+    if (isHydrated && !isAuthenticated && !isLoggingOutRef.current) {
       const next = pathname ? `?mode=login&next=${encodeURIComponent(pathname)}` : "?mode=login";
       router.replace(`/auth${next}`);
     }
   }, [isHydrated, isAuthenticated, pathname, router]);
 
   const handleLogout = () => {
+    isLoggingOutRef.current = true;
     logout();
-    router.push("/");
+    router.replace("/");
   };
 
   if (!isHydrated) {
