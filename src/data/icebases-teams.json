@@ -1,0 +1,4731 @@
+[
+  {
+    "slug": "17ers",
+    "nameKo": "17ers",
+    "nameEn": "17ers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/17ers.jpg",
+    "region": "경북 포항시",
+    "practiceRegions": [
+      "경북",
+      "포항"
+    ],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "breakers-2026",
+    "nameKo": "2026 Breakers",
+    "nameEn": "2026 Breakers",
+    "logoUrl": null,
+    "region": "부산",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "2bdogs",
+    "nameKo": "투비독스",
+    "nameEn": "2BDOGS",
+    "logoUrl": null,
+    "region": "서울 강남구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "aegis",
+    "nameKo": "아이기스",
+    "nameEn": "Aegis",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/aegis.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "경기",
+      "서울",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "airbag",
+    "nameKo": "에어백",
+    "nameEn": "Airbag",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/airbag.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "고양",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "anam-rabbits",
+    "nameKo": "안암 래빗츠",
+    "nameEn": "Anam Rabbits",
+    "logoUrl": null,
+    "region": "서울 성북구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "tiger-sharks-anam",
+    "nameKo": "안암 타이거샥스",
+    "nameEn": "Anam Tiger Sharks",
+    "logoUrl": null,
+    "region": "서울 성북구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "antlers",
+    "nameKo": "앤틀러스",
+    "nameEn": "Antlers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/antlers.jpg",
+    "region": "",
+    "practiceRegions": [
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "anyang-g-sports",
+    "nameKo": "안양 G-스포츠클럽",
+    "nameEn": "Anyang G Sports Club",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/anyang-g-sports.jpg",
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "안양"
+    ],
+    "ageGroup": [
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "arctic-fox",
+    "nameKo": "아틱폭스",
+    "nameEn": "Arctic Fox",
+    "logoUrl": null,
+    "region": "서울 영등포구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ares",
+    "nameKo": "아레스",
+    "nameEn": "Ares",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ares.jpg",
+    "region": "전남 광양시",
+    "practiceRegions": [
+      "경기",
+      "고양",
+      "광양",
+      "김포",
+      "일산",
+      "전남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ares-gwangyang-sc",
+    "nameKo": "아레스광양스포츠클럽",
+    "nameEn": "Ares Gwangyang Sports Club",
+    "logoUrl": null,
+    "region": "전남 광양시",
+    "practiceRegions": [
+      "광양",
+      "전남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "asp-griffins",
+    "nameKo": "ASP GRIFFINS",
+    "nameEn": "ASP Griffins",
+    "logoUrl": null,
+    "region": "경기 수원시영통구",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "assemble",
+    "nameKo": "어셈블",
+    "nameEn": "Assemble",
+    "logoUrl": null,
+    "region": "서울 강서구",
+    "practiceRegions": [
+      "강남",
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "asura",
+    "nameKo": "아수라",
+    "nameEn": "Asura",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "bc-jets",
+    "nameKo": "B.C 제츠",
+    "nameEn": "B.C Jets",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/bc-jets.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "고양",
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "baekho",
+    "nameKo": "백호",
+    "nameEn": "Baekho",
+    "logoUrl": null,
+    "region": "경기 하남시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "bluebears",
+    "nameKo": "바우어블루베어스",
+    "nameEn": "Bauer Blue Bears",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/bluebears.jpg",
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "be-a-goalie",
+    "nameKo": "BE A GOALIE",
+    "nameEn": "Be A Goalie",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "골리스쿨"
+  },
+  {
+    "slug": "bears-hi",
+    "nameKo": "베어스HI",
+    "nameEn": "Bears HI",
+    "logoUrl": null,
+    "region": "강원 춘천시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "beast",
+    "nameKo": "비스트",
+    "nameEn": "Beast",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/beast.jpg",
+    "region": "서울 양천구",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "bingshins",
+    "nameKo": "빙신스",
+    "nameEn": "Bingshins",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "안양"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "black-bears",
+    "nameKo": "블랙베어스",
+    "nameEn": "Black Bears",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/black-bears.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "black-bears-adult",
+    "nameKo": "블랙베어스 성인",
+    "nameEn": "Black Bears Adult",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/black-bears-adult.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "black-knights",
+    "nameKo": "블랙나이츠",
+    "nameEn": "Black Knights",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/black-knights.jpg",
+    "region": "",
+    "practiceRegions": [
+      "구로",
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "blackmachine",
+    "nameKo": "블랙머신",
+    "nameEn": "Blackmachine",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/blackmachine.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "과천",
+      "구로",
+      "김포",
+      "서울",
+      "인천"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "blitz",
+    "nameKo": "제니스 블리츠",
+    "nameEn": "Blitz",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/blitz.jpg",
+    "region": "서울 구로구",
+    "practiceRegions": [
+      "목동",
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "blue-eagles",
+    "nameKo": "블루이글스",
+    "nameEn": "Blue Eagles",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/blue-eagles.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "blue-sabers",
+    "nameKo": "블루세이버즈",
+    "nameEn": "Blue Sabers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/blue-sabers.jpg",
+    "region": "경기 수원시영통구",
+    "practiceRegions": [
+      "경기",
+      "수원"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "blue-wings",
+    "nameKo": "블루윙스",
+    "nameEn": "Blue Wings",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "bolt-adult",
+    "nameKo": "볼트 성인",
+    "nameEn": "Bolt Adult",
+    "logoUrl": "/logos/bolt.png",
+    "region": "경기 하남시",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "bolt",
+    "nameKo": "볼트키즈",
+    "nameEn": "Bolt Kids",
+    "logoUrl": "/logos/bolt.png",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "boseong-hs",
+    "nameKo": "보성고등학교",
+    "nameEn": "Boseong High School",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "breakers",
+    "nameKo": "브레이커스",
+    "nameEn": "Breakers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/breakers.jpg",
+    "region": "부산",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "buffalo-wings",
+    "nameKo": "버팔로윙스",
+    "nameEn": "Buffalo Wings",
+    "logoUrl": null,
+    "region": "서울 성북구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "bundang-ms",
+    "nameKo": "분당중학교",
+    "nameEn": "Bundang Middle School",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/bundang-ms.jpg",
+    "region": "경기",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "solar-bears-bundang",
+    "nameKo": "분당 솔라베어스",
+    "nameEn": "Bundang Solar Bears",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/solar-bears.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "busan-blade",
+    "nameKo": "부산 블레이드",
+    "nameEn": "Busan Blade",
+    "logoUrl": null,
+    "region": "부산",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "busan-select-jr",
+    "nameKo": "JR.부산아이스하키대표팀",
+    "nameEn": "Busan Junior Select",
+    "logoUrl": null,
+    "region": "부산",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "busan-marina",
+    "nameKo": "부산마리나",
+    "nameEn": "Busan Marina",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/busan-marina.jpg",
+    "region": "부산",
+    "practiceRegions": [
+      "부산"
+    ],
+    "ageGroup": [
+      "혼합 전연령"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "busan-puckers",
+    "nameKo": "부산 퍽커스",
+    "nameEn": "Busan Puckers",
+    "logoUrl": null,
+    "region": "부산",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "capitals",
+    "nameKo": "캐피탈스",
+    "nameEn": "Capitals",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/capitals.jpg",
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "chadwick-dolphins",
+    "nameKo": "채드윅돌핀스",
+    "nameEn": "Chadwick Dolphins",
+    "logoUrl": null,
+    "region": "인천",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "chameleonz",
+    "nameKo": "인천 카멜레온즈",
+    "nameEn": "Chameleonz",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/chameleonz.jpg",
+    "region": "인천 연수구",
+    "practiceRegions": [
+      "인천"
+    ],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "chameleonz-kids",
+    "nameKo": "카멜레온즈 키즈",
+    "nameEn": "Chameleonz Kids",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/chameleonz-kids.jpg",
+    "region": "",
+    "practiceRegions": [
+      "인천"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "changwon-devils",
+    "nameKo": "창원데블스",
+    "nameEn": "Changwon Devils",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/changwon-devils.jpg",
+    "region": "경남",
+    "practiceRegions": [
+      "경남",
+      "창원"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "checkers",
+    "nameKo": "체커스",
+    "nameEn": "Checkers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/checkers.jpg",
+    "region": "",
+    "practiceRegions": [
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "cheongju-daeseong-es",
+    "nameKo": "청주 대성초등학교",
+    "nameEn": "Cheongju Daeseong Elementary",
+    "logoUrl": null,
+    "region": "충북 청주시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "chuncheon-tigers",
+    "nameKo": "춘천타이거스",
+    "nameEn": "Chuncheon Tigers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/chuncheon-tigers.jpg",
+    "region": "강원 춘천시",
+    "practiceRegions": [
+      "강원",
+      "춘천"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "chungbuk",
+    "nameKo": "충북 라이온즈",
+    "nameEn": "Chungbuk",
+    "logoUrl": null,
+    "region": "충북",
+    "practiceRegions": [
+      "청주",
+      "충북"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "turtles-chungnam-youth",
+    "nameKo": "충남 터틀스",
+    "nameEn": "Chungnam Turtles",
+    "logoUrl": null,
+    "region": "충남",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "commanders",
+    "nameKo": "팀 커맨더스",
+    "nameEn": "Commanders",
+    "logoUrl": null,
+    "region": "경기 용인시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "crack",
+    "nameKo": "크랙",
+    "nameEn": "Crack",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/crack.jpg",
+    "region": "",
+    "practiceRegions": [
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "croco",
+    "nameKo": "크로코아이스하키클럽",
+    "nameEn": "Croco Ice Hockey Club",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/croco.jpg",
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "김포",
+      "서울",
+      "성동",
+      "일산"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "crush",
+    "nameKo": "크러쉬",
+    "nameEn": "Crush",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/crush.jpg",
+    "region": "",
+    "practiceRegions": [
+      "강남",
+      "경기",
+      "서울",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "daegu-black-knights",
+    "nameKo": "대구 블랙나이츠",
+    "nameEn": "Daegu Black Knights",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/daegu-black-knights.jpg",
+    "region": "대구",
+    "practiceRegions": [
+      "대구"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부",
+      "고등부",
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "daegu-rabbits",
+    "nameKo": "대구래빗츠클럽팀",
+    "nameEn": "Daegu Rabbits",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/daegu-rabbits.jpg",
+    "region": "대구",
+    "practiceRegions": [
+      "대구"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "daegu-sky-eagles",
+    "nameKo": "대구스카이이글스",
+    "nameEn": "Daegu Sky Eagles",
+    "logoUrl": null,
+    "region": "대구 동구",
+    "practiceRegions": [
+      "대구"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "daejeon-eagles",
+    "nameKo": "대전 이글스",
+    "nameEn": "Daejeon Eagles",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/daejeon-eagles.jpg",
+    "region": "대전",
+    "practiceRegions": [
+      "대전"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "daejeon-ice-unicorns",
+    "nameKo": "대전 아이스 유니콘스",
+    "nameEn": "Daejeon Ice Unicorns",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/daejeon-ice-unicorns.jpg",
+    "region": "대전",
+    "practiceRegions": [
+      "대전"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "dalgubeol-sports",
+    "nameKo": "달구벌스포츠클럽",
+    "nameEn": "Dalgubeol Sports Club",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/dalgubeol-sports.jpg",
+    "region": "대구 동구",
+    "practiceRegions": [
+      "대구"
+    ],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "dinos",
+    "nameKo": "다이노스",
+    "nameEn": "Dinos",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/dinos.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "목동",
+      "서울",
+      "수지"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "dongeui-sc",
+    "nameKo": "동의과학대 스포츠클럽",
+    "nameEn": "Dong-eui Institute Sports Club",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/dongeui-sc.jpg",
+    "region": "부산 부산진구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "dongcheon-rabbits",
+    "nameKo": "동천 래빗츠",
+    "nameEn": "Dongcheon Rabbits",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/dongcheon-rabbits.jpg",
+    "region": "",
+    "practiceRegions": [
+      "노원",
+      "서울"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "tiger-sharks-dongcheon",
+    "nameKo": "동천 타이거샥스",
+    "nameEn": "Dongcheon Tiger Sharks",
+    "logoUrl": null,
+    "region": "서울 노원구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "dongseong-es",
+    "nameKo": "동성초등학교",
+    "nameEn": "Dongseong Elementary School",
+    "logoUrl": null,
+    "region": "부산",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "dragons",
+    "nameKo": "드래건스",
+    "nameEn": "Dragons",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/dragons.jpg",
+    "region": "경기 성남시분당구",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [
+      "혼합 전연령"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "eagles",
+    "nameKo": "이글스",
+    "nameEn": "Eagles",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/eagles.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "구로",
+      "서울",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "egt-goalie",
+    "nameKo": "EGT 골리스쿨",
+    "nameEn": "Elite Goalie Training",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/egt-goalie.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "일산"
+    ],
+    "ageGroup": [],
+    "teamType": "골리스쿨"
+  },
+  {
+    "slug": "epic-one",
+    "nameKo": "에픽원",
+    "nameEn": "Epic One",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/epic-one.jpg",
+    "region": "",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "flex",
+    "nameKo": "플렉스",
+    "nameEn": "Flex",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "수원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "flyers",
+    "nameKo": "플라이어스",
+    "nameEn": "Flyers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/flyers.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "구로",
+      "서울",
+      "수지",
+      "안양"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "focus",
+    "nameKo": "포커스",
+    "nameEn": "Focus",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/focus.jpg?v=2",
+    "region": "",
+    "practiceRegions": [
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "혼합 전연령"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "focus-hockey-club",
+    "nameKo": "포커스 하키 클럽",
+    "nameEn": "Focus Hockey Club",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/focus-hockey-club.jpg",
+    "region": "경기 고양시",
+    "practiceRegions": [
+      "경기",
+      "고양"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "forest",
+    "nameKo": "포레스트",
+    "nameEn": "Forest",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/forest.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "fox-hockey",
+    "nameKo": "폭스하키",
+    "nameEn": "Fox Hockey",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/fox-hockey.jpg",
+    "region": "",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "frauen",
+    "nameKo": "프라우엔",
+    "nameEn": "Frauen",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "gallops",
+    "nameKo": "갤럽스",
+    "nameEn": "Gallops",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/gallops.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "고양"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gangho",
+    "nameKo": "강호아이스하키팀",
+    "nameEn": "Gangho",
+    "logoUrl": null,
+    "region": "강원 강릉시",
+    "practiceRegions": [
+      "강릉",
+      "강원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gangnam-rabbits",
+    "nameKo": "강남 래빗츠",
+    "nameEn": "Gangnam Rabbits",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/gangnam-rabbits.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "서울",
+      "서초"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "solar-bears-gangnam",
+    "nameKo": "강남 솔라베어스",
+    "nameEn": "Gangnam Solar Bears",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/solar-bears.jpg",
+    "region": "",
+    "practiceRegions": [
+      "강남",
+      "서울"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gangnam-storms",
+    "nameKo": "강남 스톰스",
+    "nameEn": "Gangnam Storms",
+    "logoUrl": null,
+    "region": "서울 서초구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gn-arena",
+    "nameKo": "강릉 아레나",
+    "nameEn": "Gangneung Arena",
+    "logoUrl": null,
+    "region": "강원 강릉시",
+    "practiceRegions": [
+      "강릉",
+      "강원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gangwon-bears",
+    "nameKo": "강원베어스",
+    "nameEn": "Gangwon Bears",
+    "logoUrl": null,
+    "region": "강원 춘천시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ghost",
+    "nameKo": "고스트",
+    "nameEn": "Ghost",
+    "logoUrl": null,
+    "region": "서울 구로구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부",
+      "고등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "giant",
+    "nameKo": "자이언트",
+    "nameEn": "Giant",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/giant.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "서울",
+      "안암",
+      "태릉"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "giha-u18",
+    "nameKo": "GIHA U18",
+    "nameEn": "GIHA U18",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/giha-u18.jpg",
+    "region": "경기 수원시장안구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gimpo-little-yonsei",
+    "nameKo": "김포 리틀연세",
+    "nameEn": "Gimpo Little Yonsei",
+    "logoUrl": null,
+    "region": "경기 김포시",
+    "practiceRegions": [
+      "경기",
+      "김포"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gimpo-rabbits",
+    "nameKo": "김포 래빗츠",
+    "nameEn": "Gimpo Rabbits",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/gimpo-rabbits.jpg",
+    "region": "경기 김포시",
+    "practiceRegions": [
+      "경기",
+      "김포"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "girl-crush",
+    "nameKo": "걸크러쉬",
+    "nameEn": "Girl Crush",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/girl-crush.jpg",
+    "region": "",
+    "practiceRegions": [
+      "강남",
+      "경기",
+      "서울",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "golden-owls",
+    "nameKo": "골든아울스",
+    "nameEn": "Golden Owls",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/golden-owls.jpg",
+    "region": "경기 수원시권선구",
+    "practiceRegions": [
+      "경기",
+      "서울",
+      "수원",
+      "태릉",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "goyang-eagles",
+    "nameKo": "고양 이글스하키클럽",
+    "nameEn": "Goyang Eagles",
+    "logoUrl": null,
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "고양"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "goyang-rabbits",
+    "nameKo": "고양 래빗츠",
+    "nameEn": "Goyang Rabbits",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/goyang-rabbits.jpg",
+    "region": "경기 고양시덕양구",
+    "practiceRegions": [
+      "경기",
+      "고양"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "goyang-stars",
+    "nameKo": "고양 스타즈",
+    "nameEn": "Goyang Stars",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/goyang-stars.jpg",
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "고양"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "goyang-twins",
+    "nameKo": "고양 트윈스",
+    "nameEn": "Goyang Twins",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/goyang-twins.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "일산"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부"
+    ],
+    "teamType": "인라인하키"
+  },
+  {
+    "slug": "grizzlies",
+    "nameKo": "그리즐리스",
+    "nameEn": "Grizzlies",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/grizzlies.jpg",
+    "region": "",
+    "practiceRegions": [
+      "강남",
+      "경기",
+      "서울",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "grizzlies-skate-academy",
+    "nameKo": "그리즐리스 스케이트 아카데미",
+    "nameEn": "Grizzlies Skate Academy",
+    "logoUrl": null,
+    "region": "강남",
+    "practiceRegions": [
+      "강남",
+      "서울"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "gumi-eagles",
+    "nameKo": "구미 이글스",
+    "nameEn": "Gumi Eagles",
+    "logoUrl": null,
+    "region": "경북 구미시",
+    "practiceRegions": [
+      "경북",
+      "구미"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gumi-eagles-adult",
+    "nameKo": "구미 이글스 성인",
+    "nameEn": "Gumi Eagles Adult",
+    "logoUrl": null,
+    "region": "경북 구미시",
+    "practiceRegions": [
+      "경북",
+      "구미"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "guys",
+    "nameKo": "가이즈",
+    "nameEn": "Guys",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/guys.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "안양"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gwacheon-little-winia",
+    "nameKo": "과천 리틀위니아",
+    "nameEn": "Gwacheon Little Winia",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/gwacheon-little-winia.jpg",
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "과천",
+      "수지"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gwacheon-winia",
+    "nameKo": "과천위니아",
+    "nameEn": "Gwacheon Winia",
+    "logoUrl": null,
+    "region": "경기 과천시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gwangju-stars",
+    "nameKo": "광주 스타즈",
+    "nameEn": "Gwangju Stars",
+    "logoUrl": null,
+    "region": "광주",
+    "practiceRegions": [
+      "광주"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "gyeonggi-united",
+    "nameKo": "경기유나이티드",
+    "nameEn": "Gyeonggi United",
+    "logoUrl": null,
+    "region": "경기",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hammer-shooting",
+    "nameKo": "해머슈팅",
+    "nameEn": "Hammer Shooting",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hammer-shooting.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "남양주"
+    ],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "haslla-devils",
+    "nameKo": "하슬라데블스",
+    "nameEn": "Haslla Devils",
+    "logoUrl": null,
+    "region": "강원 강릉시",
+    "practiceRegions": [
+      "강릉",
+      "강원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hawks",
+    "nameKo": "호크스",
+    "nameEn": "Hawks",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hawks.jpg",
+    "region": "서울 구로구",
+    "practiceRegions": [
+      "강남",
+      "경기",
+      "목동",
+      "서울",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "skating-treadmill",
+    "nameKo": "허강코치 트레드밀",
+    "nameEn": "Heo Kang Treadmill",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/skating-treadmill.jpg",
+    "region": "",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "hera",
+    "nameKo": "헤라",
+    "nameEn": "HERA",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hera-class",
+    "nameKo": "헤라클래스",
+    "nameEn": "Hera Class",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "heroes",
+    "nameKo": "히어로즈",
+    "nameEn": "Heroes",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/heroes.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hexa",
+    "nameKo": "헥사",
+    "nameEn": "Hexa",
+    "logoUrl": null,
+    "region": "경기 화성시 병점구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hifs",
+    "nameKo": "HIFS",
+    "nameEn": "HIFS Ice Bears",
+    "logoUrl": null,
+    "region": "경기 성남시분당구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "high-17ers",
+    "nameKo": "High 17ers",
+    "nameEn": "High 17ers",
+    "logoUrl": null,
+    "region": "경북 포항시 북구",
+    "practiceRegions": [
+      "경북",
+      "포항"
+    ],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "high-pucks",
+    "nameKo": "하이퍽스",
+    "nameEn": "High Pucks",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/high-pucks.jpg",
+    "region": "",
+    "practiceRegions": [
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hl-anyang",
+    "nameKo": "HL 안양",
+    "nameEn": "HL Anyang",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hl-anyang.jpg",
+    "region": "경기 안양시",
+    "practiceRegions": [
+      "경기",
+      "안양"
+    ],
+    "ageGroup": [],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "hl-daegu",
+    "nameKo": "HL 대구",
+    "nameEn": "HL Daegu",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hl-daegu.jpg",
+    "region": "대구",
+    "practiceRegions": [
+      "대구"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hl-gimhae",
+    "nameKo": "HL 김해",
+    "nameEn": "HL Gimhae",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hl-gimhae.jpg",
+    "region": "경남 김해시",
+    "practiceRegions": [
+      "경남",
+      "김해"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hl-mokdong",
+    "nameKo": "HL 목동",
+    "nameEn": "HL Mokdong",
+    "logoUrl": "/logos/hl-mokdong.jpg",
+    "region": "서울 은평구",
+    "practiceRegions": [
+      "경기",
+      "김포",
+      "목동",
+      "서울",
+      "수지"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hl-owls",
+    "nameKo": "HL 아울즈",
+    "nameEn": "HL Owls",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hl-owls.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "고양",
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hl-owls-goyang",
+    "nameKo": "HL 아울스 고양",
+    "nameEn": "HL Owls Goyang",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hl-owls-goyang.jpg",
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "고양"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hl-u15",
+    "nameKo": "HL U15",
+    "nameEn": "HL U15",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hl-u15.jpg",
+    "region": "경기 안양시동안구",
+    "practiceRegions": [
+      "경기",
+      "안양"
+    ],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hockey-machine",
+    "nameKo": "하키머신",
+    "nameEn": "Hockey Machine",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hockey-machine.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "경기",
+      "김포",
+      "목동",
+      "서울",
+      "수원",
+      "수지"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hockey-machine-prime",
+    "nameKo": "하키머신 프라임",
+    "nameEn": "Hockey Machine Prime",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hockey-machine-prime.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "경기",
+      "목동",
+      "서울",
+      "수원",
+      "수지"
+    ],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hockey-runner",
+    "nameKo": "하키러너",
+    "nameEn": "Hockey Runner",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hockey-runner.jpg",
+    "region": "",
+    "practiceRegions": [
+      "강남",
+      "서울"
+    ],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "hockey-soldiers",
+    "nameKo": "하키솔져스",
+    "nameEn": "Hockey Soldiers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hockey-soldiers.jpg?v=2",
+    "region": "경기 성남시분당구",
+    "practiceRegions": [
+      "경기",
+      "분당",
+      "수지"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hockeya",
+    "nameKo": "하키야",
+    "nameEn": "Hockeya",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hornets",
+    "nameKo": "호네츠",
+    "nameEn": "Hornets",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/hornets.jpg",
+    "region": "경기 수원시권선구",
+    "practiceRegions": [
+      "경기",
+      "분당",
+      "수원"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hs-hockey",
+    "nameKo": "HS하키",
+    "nameEn": "HS Hockey",
+    "logoUrl": null,
+    "region": "하남",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "hush-bears",
+    "nameKo": "허쉬베어스",
+    "nameEn": "Hush Bears",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hwarang-knights",
+    "nameKo": "화랑나이츠",
+    "nameEn": "Hwarang Knights",
+    "logoUrl": null,
+    "region": "경기",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "hyperice",
+    "nameKo": "하이퍼아이스하키",
+    "nameEn": "Hyper Ice",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [
+      "서울"
+    ],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ice-crews",
+    "nameKo": "과천 아이스크루즈",
+    "nameEn": "Ice Crews",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ice-crews.jpg",
+    "region": "경기 과천시",
+    "practiceRegions": [
+      "경기",
+      "과천",
+      "군포"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부",
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ice-hounds",
+    "nameKo": "아이스 하운즈",
+    "nameEn": "Ice Hounds",
+    "logoUrl": null,
+    "region": "경기 고양시일산서구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ice-q",
+    "nameKo": "아이스큐",
+    "nameEn": "Ice Q",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ice-q.jpg",
+    "region": "서울 서대문구",
+    "practiceRegions": [
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ice-siren",
+    "nameKo": "아이스세이렌",
+    "nameEn": "Ice Siren",
+    "logoUrl": null,
+    "region": "서울 노원구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ice-tops",
+    "nameKo": "아이스탑스",
+    "nameEn": "Ice Tops",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ice-tops.jpg",
+    "region": "경기",
+    "practiceRegions": [],
+    "ageGroup": [
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "icetec",
+    "nameKo": "아이스텍",
+    "nameEn": "Icetec",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "icons-youth",
+    "nameKo": "아이콘즈유스",
+    "nameEn": "Icons Youth",
+    "logoUrl": null,
+    "region": "광주 서구",
+    "practiceRegions": [
+      "광주"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "incheon-stars",
+    "nameKo": "인천 스타즈",
+    "nameEn": "Incheon Stars",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/incheon-stars.jpg",
+    "region": "인천",
+    "practiceRegions": [
+      "인천"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "incheon-thunders",
+    "nameKo": "인천썬더스",
+    "nameEn": "Incheon Thunders",
+    "logoUrl": null,
+    "region": "인천",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "incheon-whc-thunders-adult",
+    "nameKo": "인천 WHC썬더스 성인",
+    "nameEn": "Incheon WHC Thunders Adult",
+    "logoUrl": null,
+    "region": "인천",
+    "practiceRegions": [
+      "인천"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "iron-eagles",
+    "nameKo": "성남아이언이글스",
+    "nameEn": "Iron Eagles",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/iron-eagles.jpg",
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "iron-eagles-adult",
+    "nameKo": "성남아이언이글스 성인",
+    "nameEn": "Iron Eagles Adult",
+    "logoUrl": null,
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [
+      "중등부",
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jconj",
+    "nameKo": "제이콘제이",
+    "nameEn": "J Con J",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jaggers",
+    "nameKo": "재거스",
+    "nameEn": "Jaggers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/jaggers.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jangs-hockey",
+    "nameKo": "장스하키 아카데미",
+    "nameEn": "Jangs Hockey Academy",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/jangs-hockey.jpg",
+    "region": "",
+    "practiceRegions": [
+      "강남",
+      "경기",
+      "목동",
+      "서울",
+      "수원"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "jeju-eagles-adult",
+    "nameKo": "제주이글스 성인",
+    "nameEn": "Jeju Eagles Adult",
+    "logoUrl": null,
+    "region": "제주",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jeju-islanders",
+    "nameKo": "제주 아일랜더스",
+    "nameEn": "Jeju Islanders",
+    "logoUrl": null,
+    "region": "제주",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jeju-killer-whales",
+    "nameKo": "제주 킬러웨일즈",
+    "nameEn": "Jeju Killer Whales",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/jeju-killer-whales.jpg",
+    "region": "제주 서귀포시",
+    "practiceRegions": [
+      "제주"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jeju-thunders",
+    "nameKo": "제주 썬더스",
+    "nameEn": "Jeju Thunders",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/jeju-thunders.jpg",
+    "region": "제주 서귀포시",
+    "practiceRegions": [
+      "제주"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부",
+      "고등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jeonbuk-select-u12",
+    "nameKo": "U12전북선발",
+    "nameEn": "Jeonbuk Select U12",
+    "logoUrl": null,
+    "region": "전북",
+    "practiceRegions": [
+      "전북",
+      "전주"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "jeonbuk-select-u15",
+    "nameKo": "U15전북선발",
+    "nameEn": "Jeonbuk Select U15",
+    "logoUrl": null,
+    "region": "전북",
+    "practiceRegions": [
+      "전북",
+      "전주"
+    ],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "jeonbuk-sc",
+    "nameKo": "전북스포츠클럽",
+    "nameEn": "Jeonbuk Sports Club",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/jeonbuk-sc.jpg",
+    "region": "전북 전주시 덕진구",
+    "practiceRegions": [
+      "전북",
+      "전주"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jet-riders",
+    "nameKo": "제트라이더스",
+    "nameEn": "Jet Riders",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/jet-riders.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "고양"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "joyples",
+    "nameKo": "조이플스",
+    "nameEn": "Joyples",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/joyples.jpg",
+    "region": "",
+    "practiceRegions": [
+      "구로",
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jungdong-hs",
+    "nameKo": "중동고등학교",
+    "nameEn": "Jungdong High School",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "jungdong-ms",
+    "nameKo": "중동중학교",
+    "nameEn": "Jungdong Middle School",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "junior-harts",
+    "nameKo": "주니어 하츠",
+    "nameEn": "Junior Harts",
+    "logoUrl": null,
+    "region": "경기 용인시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "kep",
+    "nameKo": "KEP",
+    "nameEn": "KEP",
+    "logoUrl": null,
+    "region": "충북 청주시 흥덕구",
+    "practiceRegions": [
+      "청주",
+      "충북"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "keunmyung-ms",
+    "nameKo": "근명중학교",
+    "nameEn": "Keunmyung Middle School",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/keunmyung-ms.jpg",
+    "region": "경기",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "kiha-women",
+    "nameKo": "KIHA",
+    "nameEn": "KIHA",
+    "logoUrl": null,
+    "region": "시도없음",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "killer-whales",
+    "nameKo": "인천 킬러웨일즈",
+    "nameEn": "Killer Whales",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/killer-whales.jpg",
+    "region": "인천 연수구",
+    "practiceRegions": [
+      "인천"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "kingkong-star",
+    "nameKo": "킹콩스타",
+    "nameEn": "King Kong Star",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "수원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "kingdom",
+    "nameKo": "킹덤",
+    "nameEn": "Kingdom",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/kingdom.jpg",
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "knights-kids",
+    "nameKo": "나이츠 어린이 아이스하키 클럽",
+    "nameEn": "Knights Kids Ice Hockey Club",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/knights-kids.jpg",
+    "region": "김포",
+    "practiceRegions": [
+      "경기",
+      "김포"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "kha",
+    "nameKo": "컨티넨탈 하키 아카데미",
+    "nameEn": "Kontinental Hockey Academy",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/kha.jpg",
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "national-team-men",
+    "nameKo": "남자국가대표",
+    "nameEn": "Korea Men's National Team",
+    "logoUrl": null,
+    "region": "시도없음",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "korea-university",
+    "nameKo": "고려대학교",
+    "nameEn": "Korea University",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/korea-university.jpg",
+    "region": "서울 성북구",
+    "practiceRegions": [
+      "서울",
+      "안암"
+    ],
+    "ageGroup": [
+      "대학부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "national-team-women",
+    "nameKo": "대한아이스하키협회 여자국가대표팀",
+    "nameEn": "Korea Women's National Team",
+    "logoUrl": null,
+    "region": "시도없음",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "national-team-women-u18",
+    "nameKo": "대한아이스하키협회 여자U18대표팀",
+    "nameEn": "Korea Women's U18 National Team",
+    "logoUrl": null,
+    "region": "시도없음",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "ksh-group",
+    "nameKo": "KSH 그룹레슨",
+    "nameEn": "KSH Group Lesson",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ksh-group.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "남양주"
+    ],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "ksh-hockey",
+    "nameKo": "강승호 코치",
+    "nameEn": "KSH Hockey",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ksh-hockey.jpg",
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "ku-tigers",
+    "nameKo": "KU Tigers",
+    "nameEn": "KU Tigers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ku-tigers.jpg",
+    "region": "서울 성북구",
+    "practiceRegions": [
+      "서울",
+      "안암"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ku-tigris",
+    "nameKo": "티그리스",
+    "nameEn": "KU Tigris",
+    "logoUrl": null,
+    "region": "서울 성북구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ku-united",
+    "nameKo": "KU 유나이티드",
+    "nameEn": "KU United",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ku-united.jpg",
+    "region": "",
+    "practiceRegions": [
+      "서울",
+      "안암"
+    ],
+    "ageGroup": [
+      "초등고학년",
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ku-united-2015",
+    "nameKo": "KU United 2015",
+    "nameEn": "KU United 2015",
+    "logoUrl": null,
+    "region": "서울 성북구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ku-united-2016",
+    "nameKo": "KU United 2016",
+    "nameEn": "KU United 2016",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ku-united-2016.jpg",
+    "region": "서울 노원구",
+    "practiceRegions": [
+      "서울",
+      "안암"
+    ],
+    "ageGroup": [
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "kw-udire",
+    "nameKo": "우디레",
+    "nameEn": "KW UDIRE",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "kwangsung-hs",
+    "nameKo": "광성고등학교",
+    "nameEn": "Kwangsung High School",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/kwangsung-hs.jpg",
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "kwangwoon-ai-hs",
+    "nameKo": "광운인공지능고등학교",
+    "nameEn": "Kwangwoon AI High School",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/kwangwoon-ai-hs.jpg",
+    "region": "서울 노원구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "kwangwoon-ms",
+    "nameKo": "광운중학교",
+    "nameEn": "Kwangwoon Middle School",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "tiger-sharks-kwangwoon",
+    "nameKo": "광운 타이거샥스",
+    "nameEn": "Kwangwoon Tiger Sharks",
+    "logoUrl": null,
+    "region": "서울 노원구",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "kwangwoon-university",
+    "nameKo": "광운대학교",
+    "nameEn": "Kwangwoon University",
+    "logoUrl": null,
+    "region": "서울 노원구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "대학부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "kwangwoon-woodyre-jr",
+    "nameKo": "광운우디레 주니어",
+    "nameEn": "Kwangwoon Woodyre Jr",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/kwangwoon-woodyre-jr.jpg",
+    "region": "서울 동대문구",
+    "practiceRegions": [
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "kyunghee-university",
+    "nameKo": "경희대학교",
+    "nameEn": "Kyung Hee University",
+    "logoUrl": null,
+    "region": "경기",
+    "practiceRegions": [],
+    "ageGroup": [
+      "대학부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "kyungbock-hs",
+    "nameKo": "경복고등학교",
+    "nameEn": "Kyungbock High School",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/kyungbock-hs.jpg",
+    "region": "서울 종로구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "kyunggi-hs",
+    "nameKo": "경기고등학교",
+    "nameEn": "Kyunggi High School",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/kyunggi-hs.jpg",
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "kyunghee-ms",
+    "nameKo": "경희중학교",
+    "nameEn": "Kyunghee Middle School",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "kyungsung-hs",
+    "nameKo": "경성고등학교",
+    "nameEn": "Kyungsung High School",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/kyungsung-hs.jpg",
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "kyungsung-ms",
+    "nameKo": "경성중학교",
+    "nameEn": "Kyungsung Middle School",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/kyungsung-ms.jpg",
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "landers",
+    "nameKo": "랜더스",
+    "nameEn": "Landers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/landers.jpg",
+    "region": "경기 김포시",
+    "practiceRegions": [
+      "경기",
+      "김포"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "leopard-academy",
+    "nameKo": "Leopard Hockey Academy",
+    "nameEn": "Leopard Hockey Academy",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "leostars",
+    "nameKo": "레오스타즈",
+    "nameEn": "Leostars",
+    "logoUrl": null,
+    "region": "경기 의정부시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "lepus",
+    "nameKo": "레푸스",
+    "nameEn": "Lepus",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/lepus.jpg",
+    "region": "",
+    "practiceRegions": [
+      "구로",
+      "서울",
+      "안암"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "levelup-hockey",
+    "nameKo": "제니스 레벨업",
+    "nameEn": "Level Up Hockey",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/levelup-hockey.jpg",
+    "region": "",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "little-hl-anyang",
+    "nameKo": "리틀HL안양",
+    "nameEn": "Little HL Anyang",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/little-hl-anyang.jpg",
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "안양"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "lopez",
+    "nameKo": "제니스 로페즈",
+    "nameEn": "Lopez",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/lopez.jpg",
+    "region": "서울 구로구",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "jeonju-magpies",
+    "nameKo": "맥파이스",
+    "nameEn": "Magpies",
+    "logoUrl": null,
+    "region": "전북 전주시",
+    "practiceRegions": [
+      "전북",
+      "전주"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "maple-hockey",
+    "nameKo": "메이플 하키 아카데미",
+    "nameEn": "Maple Hockey Academy",
+    "logoUrl": null,
+    "region": "서울 강남구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "marines",
+    "nameKo": "마린스",
+    "nameEn": "Marines",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/marines.jpg",
+    "region": "서울 노원구",
+    "practiceRegions": [
+      "경기",
+      "남양주",
+      "노원",
+      "서울",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "mavericks",
+    "nameKo": "매버릭스",
+    "nameEn": "Mavericks",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "안양"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "megaice",
+    "nameKo": "메가아이스",
+    "nameEn": "Megaice",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/megaice.jpg",
+    "region": "서울 양천구",
+    "practiceRegions": [
+      "경기",
+      "고양",
+      "목동",
+      "서울",
+      "일산"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "mgis",
+    "nameKo": "MGIs",
+    "nameEn": "MGIs",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/mgis.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "고양"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "mighty-ducks",
+    "nameKo": "마이티덕스",
+    "nameEn": "Mighty Ducks",
+    "logoUrl": null,
+    "region": "경기 김포시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "mokdong-soul",
+    "nameKo": "목동 소울하키",
+    "nameEn": "Mokdong Soul Hockey",
+    "logoUrl": null,
+    "region": "서울 양천구",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "monsters",
+    "nameKo": "몬스터즈",
+    "nameEn": "Monsters",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "mystics",
+    "nameKo": "미스틱스",
+    "nameEn": "Mystics",
+    "logoUrl": null,
+    "region": "부산",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "namchuncheon-girls-ms",
+    "nameKo": "남춘천여자중학교",
+    "nameEn": "Namchuncheon Girls' Middle School",
+    "logoUrl": null,
+    "region": "강원",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "namsung-es",
+    "nameKo": "남성초등학교",
+    "nameEn": "Namsung Elementary",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "nanooks",
+    "nameKo": "나눅스",
+    "nameEn": "Nanooks",
+    "logoUrl": null,
+    "region": "경기 고양시덕양구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "nation",
+    "nameKo": "네이션",
+    "nameEn": "Nation",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "nike-women",
+    "nameKo": "니케",
+    "nameEn": "Nike",
+    "logoUrl": null,
+    "region": "경기 수원시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "nike-hockey",
+    "nameKo": "니케",
+    "nameEn": "Nike",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "notre-dame-hounds-korea",
+    "nameKo": "노틀담하운즈코리아",
+    "nameEn": "Notre Dame Hounds Korea",
+    "logoUrl": null,
+    "region": "인천 남동구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "orca",
+    "nameKo": "오르카",
+    "nameEn": "Orca",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/orca.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "분당",
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "panthers",
+    "nameKo": "팬터스",
+    "nameEn": "Panthers",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "phoenix",
+    "nameKo": "제니스 피닉스",
+    "nameEn": "Phoenix",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/phoenix.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "pikis",
+    "nameKo": "피키스",
+    "nameEn": "Pikis",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "수원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "pine-clovers",
+    "nameKo": "강릉 파인클로버스",
+    "nameEn": "Pine Clovers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/pine-clovers.jpg",
+    "region": "강원",
+    "practiceRegions": [
+      "강릉",
+      "강원"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "pine-trees",
+    "nameKo": "파인트리즈",
+    "nameEn": "Pine Trees",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/pine-trees.jpg",
+    "region": "강원 강릉시",
+    "practiceRegions": [
+      "강릉",
+      "강원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "pink-venom",
+    "nameKo": "핑크베놈",
+    "nameEn": "Pink Venom",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "pohang-angels",
+    "nameKo": "포항엔젤스",
+    "nameEn": "Pohang Angels",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/pohang-angels.jpg",
+    "region": "경북",
+    "practiceRegions": [
+      "경북",
+      "포항"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "popeyes",
+    "nameKo": "파파이즈",
+    "nameEn": "Popeyes",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "poten-knights",
+    "nameKo": "포텐나이츠",
+    "nameEn": "Poten Knights",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/poten-knights.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "puckers",
+    "nameKo": "퍼커스",
+    "nameEn": "Puckers",
+    "logoUrl": null,
+    "region": "경남 창원시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "cheongju-pmjj",
+    "nameKo": "풍무직지",
+    "nameEn": "Pungmu Jikji",
+    "logoUrl": null,
+    "region": "충북 청주시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "queens",
+    "nameKo": "퀸즈",
+    "nameEn": "Queens",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "rabbits-warrior",
+    "nameKo": "래빗츠 워리어",
+    "nameEn": "Rabbits Warrior",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/rabbits-warrior.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "노원",
+      "서울",
+      "안암"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "rangers",
+    "nameKo": "레인저스",
+    "nameEn": "Rangers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/rangers.jpg",
+    "region": "",
+    "practiceRegions": [
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "rangers-youth",
+    "nameKo": "레인저스 유소년",
+    "nameEn": "Rangers Youth",
+    "logoUrl": null,
+    "region": "서울 양천구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "raptors",
+    "nameKo": "랩터스",
+    "nameEn": "Raptors",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/raptors.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "수지"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "rays",
+    "nameKo": "레이즈",
+    "nameEn": "Rays",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "daegu-reddevils",
+    "nameKo": "레드데빌스",
+    "nameEn": "Red Devils",
+    "logoUrl": null,
+    "region": "대구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "red-eagles",
+    "nameKo": "레드이글스",
+    "nameEn": "Red Eagles",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/red-eagles.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "수원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "red-lion",
+    "nameKo": "레드 라이언",
+    "nameEn": "Red Lion",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/red-lion.jpg",
+    "region": "부산",
+    "practiceRegions": [
+      "부산"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부",
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "rex-lions",
+    "nameKo": "강릉 렉스라이온스",
+    "nameEn": "Rex Lions",
+    "logoUrl": null,
+    "region": "강원 강릉시",
+    "practiceRegions": [
+      "강릉",
+      "강원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "rhinos",
+    "nameKo": "라이노스",
+    "nameEn": "Rhinos",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/rhinos.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "rockets-runners",
+    "nameKo": "로켓츠",
+    "nameEn": "Rockets",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/rockets-runners.jpg",
+    "region": "",
+    "practiceRegions": [
+      "강남",
+      "경기",
+      "서울",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "rockets-universe",
+    "nameKo": "로켓츠 유니버스",
+    "nameEn": "Rockets Universe",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ronins",
+    "nameKo": "로닌스",
+    "nameEn": "Ronins",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ronins.jpg",
+    "region": "",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ruby-ducks",
+    "nameKo": "루비덕스",
+    "nameEn": "Ruby Ducks",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ruby-ducks.jpg",
+    "region": "인천",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "rvd",
+    "nameKo": "알브이디",
+    "nameEn": "RVD",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "killer-whales-sejong",
+    "nameKo": "세종 킬러웨일즈",
+    "nameEn": "Sejong Killer Whales",
+    "logoUrl": null,
+    "region": "세종",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sejong-kings",
+    "nameKo": "세종킹스",
+    "nameEn": "Sejong Kings",
+    "logoUrl": null,
+    "region": "세종",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sejong-middle",
+    "nameKo": "세종 중등 아이스하키클럽",
+    "nameEn": "Sejong Middle Ice Hockey Club",
+    "logoUrl": null,
+    "region": "세종",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sejong-turtles",
+    "nameKo": "세종터틀스",
+    "nameEn": "Sejong Turtles",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/sejong-turtles.jpg",
+    "region": "세종",
+    "practiceRegions": [
+      "세종"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "seongnam-bluebears",
+    "nameKo": "성남블루베어스",
+    "nameEn": "Seongnam Blue Bears",
+    "logoUrl": null,
+    "region": "경기 성남시분당구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "seongnam-blue-eagles",
+    "nameKo": "성남블루이글스",
+    "nameEn": "Seongnam Blue Eagles",
+    "logoUrl": null,
+    "region": "경기 성남시분당구",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [
+      "혼합 전연령"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "seongnam-stars",
+    "nameKo": "성남스타즈",
+    "nameEn": "Seongnam Stars",
+    "logoUrl": null,
+    "region": "분당",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "tiger-sharks-seongnam",
+    "nameKo": "성남 타이거샥스",
+    "nameEn": "Seongnam Tiger Sharks",
+    "logoUrl": null,
+    "region": "경기 성남시",
+    "practiceRegions": [
+      "경기",
+      "분당"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sfs",
+    "nameKo": "SFS Hockey Club",
+    "nameEn": "SFS Hockey Club",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "shift-hockey",
+    "nameKo": "쉬프트 하키",
+    "nameEn": "SHIFT Hockey",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/shift-hockey.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "고양",
+      "일산"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "siberia",
+    "nameKo": "시베리아",
+    "nameEn": "Siberia",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sica-knights",
+    "nameKo": "시카나이츠",
+    "nameEn": "Sica Knights",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sirius",
+    "nameKo": "시리우스",
+    "nameEn": "Sirius",
+    "logoUrl": null,
+    "region": "서울 성동구",
+    "practiceRegions": [
+      "서울",
+      "성동"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sirius-adult",
+    "nameKo": "시리우스 성인",
+    "nameEn": "Sirius Adult",
+    "logoUrl": null,
+    "region": "서울 성동구",
+    "practiceRegions": [
+      "노원",
+      "서울",
+      "성동"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sja-jeju-u15",
+    "nameKo": "SJA Jeju Hilltoppers U15",
+    "nameEn": "SJA Jeju Hilltoppers U15",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/sja-jeju-u15.jpg",
+    "region": "제주 서귀포시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sja-jeju-u18",
+    "nameKo": "SJA Jeju Hilltoppers U18",
+    "nameEn": "SJA Jeju Hilltoppers U18",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/sja-jeju-u18.jpg",
+    "region": "제주 서귀포시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "고등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "skillup",
+    "nameKo": "스킬업",
+    "nameEn": "Skill Up",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/skillup.jpg",
+    "region": "",
+    "practiceRegions": [
+      "강남",
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "skills",
+    "nameKo": "스킬즈",
+    "nameEn": "Skills",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "노원",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sky-eagles",
+    "nameKo": "스카이이글스",
+    "nameEn": "Sky Eagles",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sky-whales",
+    "nameKo": "스카이웨일즈",
+    "nameEn": "Sky Whales",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/sky-whales.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sog-academy",
+    "nameKo": "SOG 골리 아카데미",
+    "nameEn": "SOG Academy",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/sog-academy.jpg",
+    "region": "",
+    "practiceRegions": [
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [],
+    "teamType": "골리스쿨"
+  },
+  {
+    "slug": "solar-bears",
+    "nameKo": "솔라베어스",
+    "nameEn": "Solar Bears",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/solar-bears.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "김포"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sonics",
+    "nameKo": "소닉스",
+    "nameEn": "Sonics",
+    "logoUrl": null,
+    "region": "대구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "southern-kings",
+    "nameKo": "서던킹스",
+    "nameEn": "Southern Kings",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/southern-kings.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경북",
+      "부산",
+      "포항"
+    ],
+    "ageGroup": [
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "sp-hockey",
+    "nameKo": "SP하키",
+    "nameEn": "SP Hockey",
+    "logoUrl": null,
+    "region": "하남",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "spartans",
+    "nameKo": "스파르탄스",
+    "nameEn": "Spartans",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/spartans.jpg",
+    "region": "대구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "speed-hockey",
+    "nameKo": "스피드 하키 아카데미",
+    "nameEn": "Speed Hockey Academy",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/speed-hockey.jpg",
+    "region": "",
+    "practiceRegions": [
+      "노원",
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "sphex",
+    "nameKo": "SPHEX",
+    "nameEn": "Sphex",
+    "logoUrl": null,
+    "region": "대전",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ssw-academy",
+    "nameKo": "신상우 아카데미",
+    "nameEn": "SSW Academy",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ssw-academy.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "super-b",
+    "nameKo": "슈퍼비",
+    "nameEn": "Super B",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/super-b.jpg",
+    "region": "",
+    "practiceRegions": [
+      "강남",
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "supernova",
+    "nameKo": "슈퍼노바",
+    "nameEn": "Supernova",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "superstars",
+    "nameKo": "슈퍼스타즈",
+    "nameEn": "Superstars",
+    "logoUrl": null,
+    "region": "서울 노원구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "suwon-city-women",
+    "nameKo": "수원시청 여자아이스하키팀",
+    "nameEn": "Suwon City Women",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/suwon-city-women.jpg",
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "수원"
+    ],
+    "ageGroup": [],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "suwon-eagles",
+    "nameKo": "수원 이글스",
+    "nameEn": "Suwon Eagles",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/suwon-eagles.jpg",
+    "region": "경기 수원시권선구",
+    "practiceRegions": [
+      "경기",
+      "분당",
+      "수원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "suwon-little-eagles",
+    "nameKo": "수원 리틀이글스",
+    "nameEn": "Suwon Little Eagles",
+    "logoUrl": null,
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "수원"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "t-rex",
+    "nameKo": "티렉스",
+    "nameEn": "T-Rex",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/t-rex.jpg",
+    "region": "경기 성남시분당구",
+    "practiceRegions": [
+      "경기",
+      "구로",
+      "분당",
+      "서울",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "t-rex-adult",
+    "nameKo": "티렉스 성인",
+    "nameEn": "T-Rex Adult",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/t-rex-adult.jpg",
+    "region": "경기 하남시",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "taurus",
+    "nameKo": "타우루스",
+    "nameEn": "Taurus",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "team-ku",
+    "nameKo": "팀KU",
+    "nameEn": "Team KU",
+    "logoUrl": null,
+    "region": "세종",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "team-reslo",
+    "nameKo": "TEAM 리슬로",
+    "nameEn": "Team Reslo",
+    "logoUrl": null,
+    "region": "경기 하남시",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "thunders",
+    "nameKo": "썬더스",
+    "nameEn": "Thunders",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/thunders.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "강남",
+      "경기",
+      "목동",
+      "서울",
+      "안암",
+      "태릉",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "thunders-united",
+    "nameKo": "썬더스 유나이티드",
+    "nameEn": "Thunders United",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/thunders-united.jpg",
+    "region": "서울 송파구",
+    "practiceRegions": [
+      "경기",
+      "고양",
+      "노원",
+      "서울",
+      "안암"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부",
+      "고등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "tiger-sharks",
+    "nameKo": "타이거샥스",
+    "nameEn": "Tiger Sharks",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/tiger-sharks.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "tiger-sharks-adult",
+    "nameKo": "타이거샥스 성인",
+    "nameEn": "Tiger Sharks Adult",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/tiger-sharks-adult.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "titans",
+    "nameKo": "타이탄스",
+    "nameEn": "Titans",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "tolpi-knights",
+    "nameKo": "톨피나이츠",
+    "nameEn": "Tolpi Knights",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "topgun",
+    "nameKo": "탑건",
+    "nameEn": "Top Gun",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/topgun.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "수원"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "torpedoes",
+    "nameKo": "톨피도즈",
+    "nameEn": "Torpedoes",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/torpedoes.jpg",
+    "region": "",
+    "practiceRegions": [
+      "노원",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "treasures",
+    "nameKo": "트레져스",
+    "nameEn": "Treasures",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/treasures.jpg",
+    "region": "인천",
+    "practiceRegions": [
+      "경기",
+      "수지",
+      "인천",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "trident",
+    "nameKo": "광운트라이던트",
+    "nameEn": "Trident",
+    "logoUrl": null,
+    "region": "서울 노원구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "trident-adult",
+    "nameKo": "트라이던트 성인",
+    "nameEn": "Trident Adult",
+    "logoUrl": null,
+    "region": "서울 노원구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "turbulence",
+    "nameKo": "터뷸런스",
+    "nameEn": "Turbulence",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/turbulence.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "고양"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "turtles-chungnam",
+    "nameKo": "터틀스",
+    "nameEn": "Turtles",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/turtles-chungnam.jpg",
+    "region": "충남",
+    "practiceRegions": [
+      "아산",
+      "충남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "uijeongbu-herons",
+    "nameKo": "의정부 헤론스",
+    "nameEn": "Uijeongbu Herons",
+    "logoUrl": null,
+    "region": "경기 의정부시",
+    "practiceRegions": [
+      "경기",
+      "의정부"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "uijeongbu-leopards",
+    "nameKo": "의정부레오파즈",
+    "nameEn": "Uijeongbu Leopards",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/uijeongbu-leopards.jpg",
+    "region": "경기 의정부시",
+    "practiceRegions": [
+      "경기",
+      "의정부"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "uijeongbu-little-winia",
+    "nameKo": "의정부 리틀위니아",
+    "nameEn": "Uijeongbu Little Winia",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/uijeongbu-little-winia.jpg",
+    "region": "경기",
+    "practiceRegions": [
+      "경기",
+      "의정부"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "uijeongbu-winia",
+    "nameKo": "의정부 위니아",
+    "nameEn": "Uijeongbu Winia",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "의정부"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ulsan-dolphins",
+    "nameKo": "울산 돌핀스",
+    "nameEn": "Ulsan Dolphins",
+    "logoUrl": null,
+    "region": "울산",
+    "practiceRegions": [
+      "울산"
+    ],
+    "ageGroup": [
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ulsan-leviathans",
+    "nameKo": "울산레비아탄스",
+    "nameEn": "Ulsan Leviathans",
+    "logoUrl": null,
+    "region": "울산 동구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "ulsan-rabbits",
+    "nameKo": "울산래빗츠",
+    "nameEn": "Ulsan Rabbits",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/ulsan-rabbits.jpg",
+    "region": "울산",
+    "practiceRegions": [
+      "울산"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "unicorns",
+    "nameKo": "유니콘즈",
+    "nameEn": "Unicorns",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/unicorns.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "vanguard",
+    "nameKo": "뱅가드",
+    "nameEn": "Vanguard",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/vanguard.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "velix-sc",
+    "nameKo": "벨릭스 스포츠클럽",
+    "nameEn": "Velix Sports Club",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/velix-sc.jpg",
+    "region": "광주",
+    "practiceRegions": [
+      "광주"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "vikings",
+    "nameKo": "바이킹스",
+    "nameEn": "Vikings",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/vikings.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "안양"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "warrior-canes",
+    "nameKo": "워리어케인스",
+    "nameEn": "Warrior Canes",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/warrior-canes.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "목동",
+      "서울",
+      "인천"
+    ],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "warriors",
+    "nameKo": "워리어스",
+    "nameEn": "Warriors",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/warriors.jpg",
+    "region": "인천",
+    "practiceRegions": [
+      "목동",
+      "서울",
+      "인천"
+    ],
+    "ageGroup": [
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "waves-hockey",
+    "nameKo": "웨이브즈",
+    "nameEn": "Waves Hockey",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/waves-hockey.jpg",
+    "region": "",
+    "practiceRegions": [
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "waves-kids",
+    "nameKo": "웨이브즈키즈",
+    "nameEn": "Waves Kids Hockey",
+    "logoUrl": "/logos/waves-kids.png",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "목동",
+      "서울",
+      "수지"
+    ],
+    "ageGroup": [
+      "유아/초등저학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "wekeyd",
+    "nameKo": "위키드 재능기부 아이스하키단",
+    "nameEn": "WEKEYD",
+    "logoUrl": null,
+    "region": "",
+    "practiceRegions": [],
+    "ageGroup": [],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "werewolves",
+    "nameKo": "웨어울브즈",
+    "nameEn": "Werewolves",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/werewolves.jpg",
+    "region": "",
+    "practiceRegions": [
+      "경기",
+      "고양",
+      "김포"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "west",
+    "nameKo": "WEST",
+    "nameEn": "West",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "white-sharks",
+    "nameKo": "화이트샤크스",
+    "nameEn": "White Sharks",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/white-sharks.jpg",
+    "region": "인천 연수구",
+    "practiceRegions": [
+      "인천"
+    ],
+    "ageGroup": [
+      "중등부",
+      "고등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "winnings",
+    "nameKo": "위닝스",
+    "nameEn": "Winnings",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "wolfpack",
+    "nameKo": "울프팩",
+    "nameEn": "Wolfpack",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/wolfpack.jpg",
+    "region": "경기 고양시덕양구",
+    "practiceRegions": [
+      "강남",
+      "경기",
+      "고양",
+      "서울",
+      "서초",
+      "태릉"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "wolves-gwangju",
+    "nameKo": "울브스아이스하키단",
+    "nameEn": "Wolves",
+    "logoUrl": null,
+    "region": "광주",
+    "practiceRegions": [
+      "광주"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "wolves",
+    "nameKo": "울브즈",
+    "nameEn": "Wolves",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/wolves.jpg",
+    "region": "경기 수원시권선구",
+    "practiceRegions": [
+      "경기",
+      "하남"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "wyverns",
+    "nameKo": "와이번즈",
+    "nameEn": "Wyverns",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/wyverns.jpg",
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "wyverns-adult",
+    "nameKo": "와이번즈 성인",
+    "nameEn": "Wyverns Adult",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "wyverns-women",
+    "nameKo": "와이번즈 여성",
+    "nameEn": "Wyverns Women",
+    "logoUrl": null,
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "yonsei-little",
+    "nameKo": "연세리틀",
+    "nameEn": "Yonsei Little",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/yonsei-little.jpg",
+    "region": "대구 동구",
+    "practiceRegions": [
+      "대구"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "yonsei-united",
+    "nameKo": "연세유나이티드",
+    "nameEn": "Yonsei United",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/yonsei-united.jpg",
+    "region": "",
+    "practiceRegions": [
+      "서울",
+      "태릉"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년",
+      "중등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "yonsei-university",
+    "nameKo": "연세대학교",
+    "nameEn": "Yonsei University",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/yonsei-university.jpg",
+    "region": "서울",
+    "practiceRegions": [],
+    "ageGroup": [
+      "대학부"
+    ],
+    "teamType": "엘리트"
+  },
+  {
+    "slug": "zenith",
+    "nameKo": "제니스",
+    "nameEn": "Zenith",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/zenith.jpg",
+    "region": "서울",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "zenith-avengers",
+    "nameKo": "제니스 어벤져스",
+    "nameEn": "Zenith Avengers",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/zenith-avengers.jpg",
+    "region": "서울 구로구",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [
+      "중등부",
+      "고등부"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "zenith-training",
+    "nameKo": "제니스 트레이닝센터",
+    "nameEn": "Zenith Training Center",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/zenith-training.jpg",
+    "region": "",
+    "practiceRegions": [
+      "구로",
+      "서울"
+    ],
+    "ageGroup": [],
+    "teamType": "아카데미·레슨"
+  },
+  {
+    "slug": "zenith-wyverns",
+    "nameKo": "제니스 와이번즈",
+    "nameEn": "Zenith Wyverns",
+    "logoUrl": null,
+    "region": "서울 구로구",
+    "practiceRegions": [],
+    "ageGroup": [
+      "유아/초등저학년",
+      "초등고학년"
+    ],
+    "teamType": "클럽"
+  },
+  {
+    "slug": "zenius",
+    "nameKo": "제니우스",
+    "nameEn": "Zenius",
+    "logoUrl": "https://pfkhbjwjqcbwbtkfcfci.supabase.co/storage/v1/object/public/team-logos/zenius.jpg",
+    "region": "",
+    "practiceRegions": [
+      "목동",
+      "서울"
+    ],
+    "ageGroup": [
+      "성인부"
+    ],
+    "teamType": "클럽"
+  }
+]
